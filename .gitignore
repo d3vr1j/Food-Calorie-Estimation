@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store
+
+# Photos are downloaded by the notebook (git clone of food_mnist)
+data/
+# Pretrained MobileNetV2 weights are downloaded automatically
+models/mobilenet_v2_imagenet_notop.h5
